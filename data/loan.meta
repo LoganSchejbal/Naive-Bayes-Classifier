@@ -1,0 +1,7 @@
+employment:unemployed,part_time,full_time,self_employed
+income:very_low,low,medium,high
+credit:very_poor,poor,good,excellent
+debt:very_high,high,medium,low
+collateral:none,small,medium,large
+history:none,short,medium,long
+class:denied,review,approved,preferred

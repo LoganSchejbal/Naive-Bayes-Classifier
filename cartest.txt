@@ -1,0 +1,1969 @@
+
+vhigh, med, 5more, 4, med, low
+P(unacc) = 0.00047481035428043435
+P(acc) = 1.8463845646817712e-06
+P(good) = 1.6202125426073962e-07
+P(vgood) = 1.635576070349337e-07
+The model classifies query as: unacc
+high, med, 3, 2, small, high
+P(unacc) = 0.000416691963933688
+P(acc) = 2.3736839293373375e-06
+P(good) = 1.0270604460566503e-07
+P(vgood) = 1.657096808117092e-08
+The model classifies query as: unacc
+vhigh, med, 2, 4, big, high
+P(unacc) = 0.0002391385985005017
+P(acc) = 0.0002472239257219658
+P(good) = 2.308417108324443e-06
+P(vgood) = 7.2309678899654886e-06
+The model classifies query as: acc
+vhigh, high, 4, 2, big, low
+P(unacc) = 0.0009142011711128278
+P(acc) = 1.181194102828313e-08
+P(good) = 3.086119128775993e-10
+P(vgood) = 7.812570349302452e-09
+The model classifies query as: unacc
+vhigh, vhigh, 3, 4, big, med
+P(unacc) = 0.00036084274447415935
+P(acc) = 0.00016890879990698915
+P(good) = 2.005977433704395e-07
+P(vgood) = 1.1935871366989856e-08
+The model classifies query as: unacc
+med, high, 3, more, small, low
+P(unacc) = 0.000455975333997861
+P(acc) = 2.0309465360136475e-06
+P(good) = 1.460036908609944e-07
+P(vgood) = 1.0384208089281179e-07
+The model classifies query as: unacc
+vhigh, vhigh, 2, 4, med, high
+P(unacc) = 0.0003413023865916163
+P(acc) = 0.00013893536600723545
+P(good) = 1.677396514699422e-07
+P(vgood) = 2.693889998222437e-07
+The model classifies query as: unacc
+med, med, 5more, 4, big, med
+P(unacc) = 0.0001998176431123158
+P(acc) = 0.0004583854973906845
+P(good) = 7.869603778378781e-05
+P(vgood) = 5.164977064261065e-06
+The model classifies query as: acc
+low, vhigh, 4, more, small, high
+P(unacc) = 0.00024297402224558837
+P(acc) = 0.00017438155044386403
+P(good) = 6.87340452360989e-06
+P(vgood) = 1.192400783423721e-06
+The model classifies query as: unacc
+low, med, 3, 2, big, low
+P(unacc) = 0.0005617799852578567
+P(acc) = 1.560990700650368e-08
+P(good) = 1.5459399422415204e-07
+P(vgood) = 2.9421922919629994e-07
+The model classifies query as: unacc
+med, vhigh, 2, 4, small, med
+P(unacc) = 0.00034622539087884164
+P(acc) = 0.0001549271399870915
+P(good) = 3.195040980379851e-06
+P(vgood) = 5.787089147631447e-09
+The model classifies query as: unacc
+high, high, 3, 2, med, low
+P(unacc) = 0.0008739602133850613
+P(acc) = 1.6264414771154352e-08
+P(good) = 3.3039628319837096e-10
+P(vgood) = 3.401723339592109e-09
+The model classifies query as: unacc
+high, high, 3, more, small, med
+P(unacc) = 0.00032962871417736275
+P(acc) = 0.00026105306334953923
+P(good) = 2.190055362914916e-07
+P(vgood) = 5.192104044640589e-09
+The model classifies query as: unacc
+vhigh, high, 2, 2, small, low
+P(unacc) = 0.0012132304825562806
+P(acc) = 6.290820723083119e-09
+P(good) = 2.1300273202532337e-10
+P(vgood) = 1.3020950582170755e-10
+The model classifies query as: unacc
+high, vhigh, 4, 4, small, med
+P(unacc) = 0.0003729791710831157
+P(acc) = 0.00020057234037038516
+P(good) = 2.1784370320771713e-07
+P(vgood) = 5.787089147631446e-10
+The model classifies query as: unacc
+med, vhigh, 3, 2, med, med
+P(unacc) = 0.0005070373874416147
+P(acc) = 1.620027309620226e-06
+P(good) = 1.9823776991902256e-07
+P(vgood) = 7.559385199093576e-09
+The model classifies query as: unacc
+vhigh, low, 3, more, med, med
+P(unacc) = 0.0002850148362695258
+P(acc) = 0.00019410682640920633
+P(good) = 1.0635456356155563e-05
+P(vgood) = 2.5210549638977075e-07
+The model classifies query as: unacc
+med, vhigh, 2, more, big, med
+P(unacc) = 0.00029733542109351024
+P(acc) = 0.00018584464231115043
+P(good) = 3.9378880083181665e-06
+P(vgood) = 2.5173837792196793e-07
+The model classifies query as: unacc
+med, high, 4, more, med, low
+P(unacc) = 0.00039611708716063063
+P(acc) = 2.626513864439437e-06
+P(good) = 2.2111135875583294e-07
+P(vgood) = 2.869817508310434e-06
+The model classifies query as: unacc
+vhigh, low, 5more, 4, small, high
+P(unacc) = 0.00026496066476451265
+P(acc) = 0.0002052652863137201
+P(good) = 6.448173614948428e-06
+P(vgood) = 5.706793285708059e-07
+The model classifies query as: unacc
+high, high, 2, 4, big, high
+P(unacc) = 0.00024757378365799224
+P(acc) = 0.00034628814399595604
+P(good) = 1.357892416661437e-07
+P(vgood) = 3.828159471158201e-06
+The model classifies query as: acc
+vhigh, vhigh, 4, 2, big, high
+P(unacc) = 0.0005261222056779783
+P(acc) = 1.2993135131111438e-06
+P(good) = 7.406685909062382e-09
+P(vgood) = 4.253510523509111e-08
+The model classifies query as: unacc
+high, low, 4, more, med, low
+P(unacc) = 0.00041671687698326473
+P(acc) = 2.223979092884592e-06
+P(good) = 4.090560136982909e-07
+P(vgood) = 3.6669890383966647e-07
+The model classifies query as: unacc
+vhigh, vhigh, 2, 2, big, med
+P(unacc) = 0.0007197511074724687
+P(acc) = 7.771281339175945e-07
+P(good) = 6.789462083307183e-09
+P(vgood) = 4.340316860723583e-10
+The model classifies query as: unacc
+low, med, 5more, more, small, high
+P(unacc) = 0.00018609568410118954
+P(acc) = 0.0002747830491842706
+P(good) = 0.00011684787690136814
+P(vgood) = 1.7736961653427853e-05
+The model classifies query as: acc
+high, high, 2, more, med, med
+P(unacc) = 0.00032139606386994823
+P(acc) = 0.00024114705634031516
+P(good) = 2.4322249463141623e-07
+P(vgood) = 7.174543770776085e-08
+The model classifies query as: unacc
+med, low, 2, more, med, low
+P(unacc) = 0.00038682579298024574
+P(acc) = 1.717857604968995e-06
+P(good) = 5.999488200908266e-06
+P(vgood) = 3.6669890383966656e-06
+The model classifies query as: unacc
+low, vhigh, 5more, 4, small, low
+P(unacc) = 0.0005083819874300167
+P(acc) = 1.1185786647168877e-06
+P(good) = 2.4688953030207937e-07
+P(vgood) = 1.4684738712114796e-08
+The model classifies query as: unacc
+med, vhigh, 2, more, med, high
+P(unacc) = 0.0002558596057136498
+P(acc) = 0.00020636894649167
+P(good) = 3.891559914102659e-06
+P(vgood) = 7.81228099484507e-06
+The model classifies query as: unacc
+vhigh, low, 2, more, med, med
+P(unacc) = 0.000313280770445016
+P(acc) = 0.00014378283437718986
+P(good) = 8.999232301362401e-06
+P(vgood) = 1.8334945191983324e-07
+The model classifies query as: unacc
+med, low, 2, 4, big, med
+P(unacc) = 0.00021715342036863542
+P(acc) = 0.0002871205862776814
+P(good) = 0.00012560504854118292
+P(vgood) = 3.9930915118656975e-06
+The model classifies query as: acc
+low, med, 5more, 4, med, low
+P(unacc) = 0.00033141125399439717
+P(acc) = 2.3079807058522146e-06
+P(good) = 5.508722644865147e-06
+P(vgood) = 4.743170604013078e-06
+The model classifies query as: unacc
+low, med, 3, more, small, low
+P(unacc) = 0.0003716998642496523
+P(acc) = 1.6760110680667107e-06
+P(good) = 4.219506665882739e-06
+P(vgood) = 2.844119215564233e-07
+The model classifies query as: unacc
+med, vhigh, 2, more, small, med
+P(unacc) = 0.0003515725011626848
+P(acc) = 0.00013856837365305077
+P(good) = 3.7062475372406274e-06
+P(vgood) = 8.391279264065599e-09
+The model classifies query as: unacc
+high, high, 4, 2, big, med
+P(unacc) = 0.00048790118877108763
+P(acc) = 2.5214275545017234e-06
+P(good) = 9.258357386327977e-09
+P(vgood) = 7.812570349302452e-09
+The model classifies query as: unacc
+low, med, 5more, more, big, med
+P(unacc) = 0.00019183615915788213
+P(acc) = 0.00030859051717745947
+P(good) = 0.00015518858650962958
+P(vgood) = 1.0859364277608888e-05
+The model classifies query as: acc
+vhigh, low, 2, 4, big, low
+P(unacc) = 0.0004919664957295189
+P(acc) = 1.2438116215324641e-06
+P(good) = 2.093417475686382e-07
+P(vgood) = 1.9965457559328484e-07
+The model classifies query as: unacc
+high, low, 4, 4, med, med
+P(unacc) = 0.0002453634308855795
+P(acc) = 0.00034562797305322414
+P(good) = 1.0579034837024765e-05
+P(vgood) = 2.5289579575149413e-07
+The model classifies query as: acc
+med, vhigh, 3, 4, med, low
+P(unacc) = 0.00046732300412050224
+P(acc) = 1.8764345097040026e-06
+P(good) = 1.6519814159918547e-07
+P(vgood) = 1.5118770398187154e-07
+The model classifies query as: unacc
+low, med, 4, 2, big, med
+P(unacc) = 0.00032894551759665784
+P(acc) = 2.250139187752309e-06
+P(good) = 5.3513305692975705e-06
+P(vgood) = 4.279552424673453e-07
+The model classifies query as: unacc
+vhigh, med, 4, more, med, low
+P(unacc) = 0.0004626233597401053
+P(acc) = 1.7339959390054896e-06
+P(good) = 1.8794465494245795e-07
+P(vgood) = 2.710383202293187e-07
+The model classifies query as: unacc
+low, med, 3, more, med, low
+P(unacc) = 0.000329717234954237
+P(acc) = 2.090084390765545e-06
+P(good) = 5.538102498971094e-06
+P(vgood) = 5.403826509572042e-06
+The model classifies query as: unacc
+high, vhigh, 5more, 4, small, low
+P(unacc) = 0.0006501423493095404
+P(acc) = 1.374253788080748e-06
+P(good) = 7.261456773590571e-09
+P(vgood) = 5.063703004177515e-10
+The model classifies query as: unacc
+med, med, 2, 4, big, high
+P(unacc) = 0.00017654527406077308
+P(acc) = 0.0004105683052168361
+P(good) = 4.6168342166488844e-05
+P(vgood) = 0.0001446193577993098
+The model classifies query as: acc
+low, vhigh, 4, 2, small, med
+P(unacc) = 0.0005292542712730485
+P(acc) = 1.0140158764933526e-06
+P(good) = 2.962674363624952e-07
+P(vgood) = 8.391279264065597e-10
+The model classifies query as: unacc
+med, vhigh, 2, 2, med, low
+P(unacc) = 0.000932140814562449
+P(acc) = 8.633239060059824e-09
+P(good) = 5.59132171566474e-09
+P(vgood) = 5.4977346902498745e-09
+The model classifies query as: unacc
+low, high, 2, 2, small, med
+P(unacc) = 0.0005063083791279734
+P(acc) = 1.0930301006356917e-06
+P(good) = 2.1726278666582986e-07
+P(vgood) = 3.776075668829519e-09
+The model classifies query as: unacc
+vhigh, med, 3, 2, med, med
+P(unacc) = 0.0005047326720441528
+P(acc) = 1.6140096128689487e-06
+P(good) = 1.6850210443116917e-07
+P(vgood) = 6.425477419229539e-09
+The model classifies query as: unacc
+low, low, 2, 4, med, med
+P(unacc) = 0.0002153400574860783
+P(acc) = 0.00020094649596117683
+P(good) = 0.0002637706019364841
+P(vgood) = 3.6669890383966647e-06
+The model classifies query as: good
+low, high, 2, more, small, high
+P(unacc) = 0.0002324398498994837
+P(acc) = 0.00018796972320572354
+P(good) = 5.040496650647252e-06
+P(vgood) = 5.365803525406745e-06
+The model classifies query as: unacc
+vhigh, high, 5more, 4, big, low
+P(unacc) = 0.0005250398735936883
+P(acc) = 1.8111642910034128e-06
+P(good) = 7.715297821939982e-09
+P(vgood) = 1.3671998111279287e-07
+The model classifies query as: unacc
+low, high, 3, more, small, med
+P(unacc) = 0.000257754784018389
+P(acc) = 0.00021248505156357846
+P(good) = 7.446188233910714e-06
+P(vgood) = 1.5057101729457706e-07
+The model classifies query as: unacc
+vhigh, high, 4, more, small, med
+P(unacc) = 0.0003616534761618472
+P(acc) = 0.00017628389463052437
+P(good) = 2.5269869572095184e-07
+P(vgood) = 7.552151337659038e-09
+The model classifies query as: unacc
+med, med, 2, more, med, low
+P(unacc) = 0.00038332510707092234
+P(acc) = 2.0569084480549812e-06
+P(good) = 2.756521605822717e-06
+P(vgood) = 2.7103832022931875e-06
+The model classifies query as: unacc
+vhigh, med, 4, 4, small, med
+P(unacc) = 0.00030707683634286604
+P(acc) = 0.00021609231427642338
+P(good) = 3.7033429545311912e-06
+P(vgood) = 9.838051550973457e-09
+The model classifies query as: unacc
+low, med, 5more, 2, small, med
+P(unacc) = 0.0004053599424570698
+P(acc) = 1.597843199322859e-06
+P(good) = 5.036546418162419e-06
+P(vgood) = 1.2482027905297574e-08
+The model classifies query as: unacc
+vhigh, high, 5more, more, med, med
+P(unacc) = 0.0003343416625757733
+P(acc) = 0.0002093679869001186
+P(good) = 3.3166703813374937e-07
+P(vgood) = 1.2555451598858145e-07
+The model classifies query as: unacc
+med, vhigh, 3, 2, med, high
+P(unacc) = 0.0004159848988517472
+P(acc) = 1.9347088733594064e-06
+P(good) = 1.5859021593521806e-07
+P(vgood) = 3.704098747555852e-07
+The model classifies query as: unacc
+low, low, 3, 2, med, low
+P(unacc) = 0.0005946096011024287
+P(acc) = 1.212197906732154e-08
+P(good) = 4.156385242635507e-07
+P(vgood) = 2.5210549638977075e-07
+The model classifies query as: unacc
+low, med, 3, 4, big, high
+P(unacc) = 0.00015185548385377777
+P(acc) = 0.0004171903746558173
+P(good) = 9.275639653449121e-05
+P(vgood) = 0.00028833484461237397
+The model classifies query as: acc
+high, med, 4, 2, med, low
+P(unacc) = 0.0007379637690395789
+P(acc) = 1.8492516214592277e-08
+P(good) = 6.480850170429585e-09
+P(vgood) = 9.346148973424782e-09
+The model classifies query as: unacc
+med, med, 5more, 2, small, med
+P(unacc) = 0.0004287460929834391
+P(acc) = 2.122848821957512e-06
+P(good) = 2.9626743636249522e-06
+P(vgood) = 8.608295107101776e-09
+The model classifies query as: unacc
+vhigh, low, 3, more, big, med
+P(unacc) = 0.00027173774762342983
+P(acc) = 0.00020875639821367473
+P(good) = 8.609655145459267e-06
+P(vgood) = 3.980613100891117e-07
+The model classifies query as: unacc
+low, low, 2, 4, med, high
+P(unacc) = 0.00017666983589526846
+P(acc) = 0.0002399792685579522
+P(good) = 0.00021101648154918726
+P(vgood) = 0.00017968246288143657
+The model classifies query as: acc
+med, vhigh, 5more, 2, med, high
+P(unacc) = 0.0004245796281668659
+P(acc) = 1.910823578626575e-06
+P(good) = 1.8298871069448242e-07
+P(vgood) = 4.714307496889267e-07
+The model classifies query as: unacc
+med, vhigh, 5more, more, big, high
+P(unacc) = 0.0002265163456972441
+P(acc) = 0.0002959252817616401
+P(good) = 4.295877827256183e-06
+P(vgood) = 2.1586565906808745e-05
+The model classifies query as: acc
+low, low, 4, 2, med, low
+P(unacc) = 0.0005823242787656018
+P(acc) = 1.2570941255000119e-08
+P(good) = 4.795829126117893e-07
+P(vgood) = 3.6669890383966647e-07
+The model classifies query as: unacc
+med, vhigh, 4, more, small, med
+P(unacc) = 0.000313243168329159
+P(acc) = 0.0001939957231142711
+P(good) = 5.053973914419038e-06
+P(vgood) = 1.6782558528131197e-08
+The model classifies query as: unacc
+high, high, 2, 2, small, high
+P(unacc) = 0.0005312158166575284
+P(acc) = 1.603709940048832e-06
+P(good) = 5.112065568607761e-09
+P(vgood) = 6.380265785263669e-09
+The model classifies query as: unacc
+high, low, 3, 2, big, med
+P(unacc) = 0.0004334684105427973
+P(acc) = 2.226320715076392e-06
+P(good) = 2.9688466018825054e-07
+P(vgood) = 1.3726252072038335e-08
+The model classifies query as: unacc
+vhigh, low, 5more, more, small, low
+P(unacc) = 0.0005484980371138041
+P(acc) = 1.1059717589304684e-06
+P(good) = 3.116617247225074e-07
+P(vgood) = 1.6887449518932014e-08
+The model classifies query as: unacc
+med, low, 2, 4, med, med
+P(unacc) = 0.00022776352234104433
+P(acc) = 0.00026697177320556345
+P(good) = 0.00015515917760969652
+P(vgood) = 2.528957957514942e-06
+The model classifies query as: acc
+med, med, 2, more, big, med
+P(unacc) = 0.0002185116014076468
+P(acc) = 0.0003074884081875399
+P(good) = 6.694409614140884e-05
+P(vgood) = 4.279552424673454e-06
+The model classifies query as: acc
+high, high, 2, 4, med, high
+P(unacc) = 0.0002596702225989365
+P(acc) = 0.000321987221610275
+P(good) = 1.677396514699422e-07
+P(vgood) = 2.424500998400194e-06
+The model classifies query as: acc
+low, vhigh, 3, 2, small, high
+P(unacc) = 0.00044337272449043367
+P(acc) = 1.1677335967223037e-06
+P(good) = 2.0541208921133e-07
+P(vgood) = 2.826812202082098e-08
+The model classifies query as: unacc
+low, high, 2, more, big, med
+P(unacc) = 0.00023960989882874215
+P(acc) = 0.00021109626037688843
+P(good) = 6.694409614140883e-06
+P(vgood) = 3.2851858318816803e-06
+The model classifies query as: unacc
+high, vhigh, 3, 2, med, med
+P(unacc) = 0.0006130542957248612
+P(acc) = 1.4980897701864458e-06
+P(good) = 9.911888495951128e-09
+P(vgood) = 3.779692599546788e-10
+The model classifies query as: unacc
+vhigh, low, 3, 2, big, low
+P(unacc) = 0.0008122081636176659
+P(acc) = 1.042947632962004e-08
+P(good) = 9.896155339608352e-09
+P(vgood) = 1.3726252072038335e-08
+The model classifies query as: unacc
+low, high, 2, more, med, med
+P(unacc) = 0.0002513172228757491
+P(acc) = 0.00019628248771886116
+P(good) = 8.26956481746815e-06
+P(vgood) = 2.080617693525064e-06
+The model classifies query as: unacc
+high, med, 2, 4, med, med
+P(unacc) = 0.0002728946160110077
+P(acc) = 0.0002956028716902574
+P(good) = 3.5644675937362715e-06
+P(vgood) = 9.346148973424782e-08
+The model classifies query as: acc
+med, vhigh, 4, 4, med, med
+P(unacc) = 0.00027363703141664
+P(acc) = 0.0002704845596951104
+P(good) = 5.718397209202575e-06
+P(vgood) = 2.1990938760999497e-07
+The model classifies query as: unacc
+high, vhigh, 3, 2, med, low
+P(unacc) = 0.0010253548960186937
+P(acc) = 1.0777624245945654e-08
+P(good) = 3.3039628319837096e-10
+P(vgood) = 3.779692599546788e-10
+The model classifies query as: unacc
+high, low, 2, more, med, high
+P(unacc) = 0.00022942286121846572
+P(acc) = 0.00026370037815631584
+P(good) = 7.19938584108992e-06
+P(vgood) = 8.984123144071828e-06
+The model classifies query as: acc
+vhigh, low, 2, 2, small, med
+P(unacc) = 0.0006311413013440731
+P(acc) = 8.006774713090368e-07
+P(good) = 2.36433032548109e-07
+P(vgood) = 3.3275762598880815e-10
+The model classifies query as: unacc
+low, med, 3, more, big, high
+P(unacc) = 0.00015420074229167394
+P(acc) = 0.0003731392170834639
+P(good) = 0.00010759741998000983
+P(vgood) = 0.0004180855246879422
+The model classifies query as: vgood
+vhigh, low, 2, more, small, low
+P(unacc) = 0.000590690193814866
+P(acc) = 8.294788191978511e-07
+P(good) = 2.2855193146317205e-07
+P(vgood) = 9.649971153675435e-09
+The model classifies query as: unacc
+low, med, 5more, 4, big, med
+P(unacc) = 0.00018891849894255312
+P(acc) = 0.00034502134212202064
+P(good) = 0.0001337832642324393
+P(vgood) = 7.489216743178543e-06
+The model classifies query as: acc
+high, vhigh, 5more, 2, med, low
+P(unacc) = 0.0010465399145314768
+P(acc) = 1.0644567156489537e-08
+P(good) = 3.8122648061350494e-10
+P(vgood) = 4.810517853968638e-10
+The model classifies query as: unacc
+high, high, 3, more, small, low
+P(unacc) = 0.0005513156311065045
+P(acc) = 1.8780795924427284e-06
+P(good) = 7.30018454304972e-09
+P(vgood) = 5.192104044640589e-09
+The model classifies query as: unacc
+high, med, 3, more, med, low
+P(unacc) = 0.00042165761777801443
+P(acc) = 2.5678179657976696e-06
+P(good) = 1.628853676167969e-07
+P(vgood) = 1.8633884515765663e-07
+The model classifies query as: unacc
+low, high, 2, more, big, low
+P(unacc) = 0.00040075599275933983
+P(acc) = 1.5186781322078304e-06
+P(good) = 2.2314698713802943e-07
+P(vgood) = 3.2851858318816803e-06
+The model classifies query as: unacc
+low, med, 3, 4, small, high
+P(unacc) = 0.00017955550696717044
+P(acc) = 0.00031106299864688125
+P(good) = 8.730013791481526e-05
+P(vgood) = 9.611161487079134e-06
+The model classifies query as: acc
+low, low, 5more, 4, big, high
+P(unacc) = 0.00015640845498181375
+P(acc) = 0.00034412121529064845
+P(good) = 0.00023294027184001193
+P(vgood) = 0.000496491015856601
+The model classifies query as: vgood
+high, high, 5more, 2, small, med
+P(unacc) = 0.0006012412002144681
+P(acc) = 1.7904874029460857e-06
+P(good) = 8.713748128308685e-09
+P(vgood) = 2.2786663518798816e-10
+The model classifies query as: unacc
+med, med, 3, more, small, med
+P(unacc) = 0.00023505878054978012
+P(acc) = 0.00030951135824140523
+P(good) = 7.446188233910715e-05
+P(vgood) = 1.9614615279753336e-07
+The model classifies query as: acc
+low, high, 5more, 4, med, med
+P(unacc) = 0.00022981670000615082
+P(acc) = 0.00029260630113645046
+P(good) = 9.721275255644375e-06
+P(vgood) = 2.5110903197716298e-06
+The model classifies query as: acc
+med, vhigh, 3, more, big, med
+P(unacc) = 0.0002705081650549981
+P(acc) = 0.00025089026712005305
+P(good) = 4.653867646194197e-06
+P(vgood) = 3.461402696427059e-07
+The model classifies query as: unacc
+low, high, 2, 2, big, med
+P(unacc) = 0.00042820019942779015
+P(acc) = 1.4659462526172808e-06
+P(good) = 2.308417108324442e-07
+P(vgood) = 1.1328227006488554e-07
+The model classifies query as: unacc
+high, low, 2, more, small, med
+P(unacc) = 0.00031524620276616197
+P(acc) = 0.00017706410365519844
+P(good) = 6.8565579438951615e-06
+P(vgood) = 9.649971153675435e-09
+The model classifies query as: unacc
+high, high, 2, more, small, high
+P(unacc) = 0.00029725480804453184
+P(acc) = 0.0002309342313670318
+P(good) = 1.482499014896251e-07
+P(vgood) = 1.850277077726464e-07
+The model classifies query as: unacc
+vhigh, med, 4, 2, med, med
+P(unacc) = 0.0004943043110515051
+P(acc) = 1.67378774667891e-06
+P(good) = 1.9442550511288755e-07
+P(vgood) = 9.346148973424782e-09
+The model classifies query as: unacc
+med, med, 2, 2, med, high
+P(unacc) = 0.00033602507484760223
+P(acc) = 2.371158349841159e-06
+P(good) = 2.281259259991214e-06
+P(vgood) = 4.579612996978145e-06
+The model classifies query as: unacc
+med, med, 3, 2, big, med
+P(unacc) = 0.00035526329432096043
+P(acc) = 2.8827038267581865e-06
+P(good) = 2.7281293098379774e-06
+P(vgood) = 2.0290981323882755e-07
+The model classifies query as: unacc
+med, high, 5more, 4, big, med
+P(unacc) = 0.0002317519696371151
+P(acc) = 0.0004180878712464484
+P(good) = 4.62917869316399e-06
+P(vgood) = 2.7343996222558583e-06
+The model classifies query as: acc
+high, high, 4, 2, med, med
+P(unacc) = 0.0005117400090693492
+P(acc) = 2.344485269975287e-06
+P(good) = 1.1436794418405148e-08
+P(vgood) = 4.947961221224886e-09
+The model classifies query as: unacc
+vhigh, med, 2, 4, small, low
+P(unacc) = 0.0005764420020193902
+P(acc) = 1.1104435471553101e-06
+P(good) = 9.052616111076245e-08
+P(vgood) = 4.919025775486728e-09
+The model classifies query as: unacc
+vhigh, med, 3, more, small, med
+P(unacc) = 0.0003183978027447021
+P(acc) = 0.0001863724307690182
+P(good) = 3.7230941169553573e-06
+P(vgood) = 9.807307639876667e-09
+The model classifies query as: unacc
+vhigh, med, 4, more, med, high
+P(unacc) = 0.00022692893225146216
+P(acc) = 0.00028784332587491123
+P(good) = 4.510671718618991e-06
+P(vgood) = 1.3280877691236614e-05
+The model classifies query as: acc
+low, low, 3, more, big, med
+P(unacc) = 0.00018966930035460875
+P(acc) = 0.0002609454977670934
+P(good) = 0.000292728274945615
+P(vgood) = 1.154377799258424e-05
+The model classifies query as: good
+vhigh, vhigh, 5more, 4, med, med
+P(unacc) = 0.00038629319782227084
+P(acc) = 0.00015511659337353998
+P(good) = 2.859198604601287e-07
+P(vgood) = 9.621035707937276e-09
+The model classifies query as: unacc
+vhigh, med, 5more, 2, small, low
+P(unacc) = 0.0009713349785820391
+P(acc) = 9.196219852217891e-09
+P(good) = 4.937790606041589e-09
+P(vgood) = 4.3041475535508884e-10
+The model classifies query as: unacc
+high, low, 2, 4, med, high
+P(unacc) = 0.00022593354013529515
+P(acc) = 0.0002948316727997698
+P(good) = 6.206367104387862e-06
+P(vgood) = 6.195946995911605e-06
+The model classifies query as: acc
+vhigh, med, 4, 2, small, low
+P(unacc) = 0.0009320096758054384
+P(acc) = 9.656030844828786e-09
+P(good) = 4.937790606041589e-09
+P(vgood) = 4.919025775486728e-10
+The model classifies query as: unacc
+vhigh, med, 2, more, med, high
+P(unacc) = 0.00025469660750586045
+P(acc) = 0.0002056023756249366
+P(good) = 3.3078259269872602e-06
+P(vgood) = 6.640438845618307e-06
+The model classifies query as: unacc
+high, low, 3, more, med, low
+P(unacc) = 0.0004255083722782703
+P(acc) = 2.144551268138713e-06
+P(good) = 3.5451521187185214e-07
+P(vgood) = 2.5210549638977075e-07
+The model classifies query as: unacc
+high, high, 3, 4, big, low
+P(unacc) = 0.0004591727134061475
+P(acc) = 2.8161987614128954e-06
+P(good) = 6.686591445681317e-09
+P(vgood) = 1.0742284230290871e-07
+The model classifies query as: unacc
+low, vhigh, 3, 2, big, high
+P(unacc) = 0.00037497362649741906
+P(acc) = 1.5661368238393251e-06
+P(good) = 2.1825034478703815e-07
+P(vgood) = 8.480436606246293e-07
+The model classifies query as: unacc
+med, med, 5more, 4, med, high
+P(unacc) = 0.00017194474574648582
+P(acc) = 0.0005090086590992354
+P(good) = 7.7770202045155e-05
+P(vgood) = 0.00016028645489423504
+The model classifies query as: acc
+med, high, 3, 4, small, low
+P(unacc) = 0.0004490403479294525
+P(acc) = 2.2707110576263698e-06
+P(good) = 1.2586525074223655e-07
+P(vgood) = 7.161522820193916e-08
+The model classifies query as: unacc
+low, vhigh, 2, more, big, low
+P(unacc) = 0.00047017829071765066
+P(acc) = 1.0063529791738637e-06
+P(good) = 2.2314698713802943e-07
+P(vgood) = 3.6502064798685335e-07
+The model classifies query as: unacc
+low, low, 2, more, big, low
+P(unacc) = 0.00034868926929060664
+P(acc) = 1.3905968439493388e-06
+P(good) = 8.256438524107091e-06
+P(vgood) = 8.395474903697629e-06
+The model classifies query as: unacc
+med, low, 4, 4, big, med
+P(unacc) = 0.00019347879935100227
+P(acc) = 0.000401968820788754
+P(good) = 0.0001712796116470676
+P(vgood) = 7.986183023731395e-06
+The model classifies query as: acc
+low, low, 3, 2, small, high
+P(unacc) = 0.0003288099735314961
+P(acc) = 1.6135955154708197e-06
+P(good) = 7.600247300819212e-06
+P(vgood) = 6.501668064788825e-07
+The model classifies query as: unacc
+high, med, 4, 2, big, low
+P(unacc) = 0.0007035865748296606
+P(acc) = 1.988817781569358e-08
+P(good) = 5.2464025189191885e-09
+P(vgood) = 1.4757077326460184e-08
+The model classifies query as: unacc
+med, low, 2, more, big, low
+P(unacc) = 0.00036880595790352624
+P(acc) = 1.8475072355326926e-06
+P(good) = 4.856728543592406e-06
+P(vgood) = 5.7899826922052614e-06
+The model classifies query as: unacc
+vhigh, low, 2, 4, med, high
+P(unacc) = 0.00025311351488841344
+P(acc) = 0.00019198341484636175
+P(good) = 6.206367104387862e-06
+P(vgood) = 6.195946995911605e-06
+The model classifies query as: unacc
+high, high, 2, 4, med, low
+P(unacc) = 0.0005293706254699349
+P(acc) = 1.9396820578932228e-06
+P(good) = 6.989152144580924e-09
+P(vgood) = 4.947961221224886e-08
+The model classifies query as: unacc
+med, vhigh, 5more, more, small, high
+P(unacc) = 0.0002678352882348522
+P(acc) = 0.00022064604341876673
+P(good) = 4.04317913153523e-06
+P(vgood) = 7.195521968936249e-07
+The model classifies query as: unacc
+med, med, 5more, 2, med, med
+P(unacc) = 0.00038032022573186605
+P(acc) = 2.647317354441133e-06
+P(good) = 3.88851010225775e-06
+P(vgood) = 1.635576070349337e-07
+The model classifies query as: unacc
+med, high, 4, 4, small, low
+P(unacc) = 0.00043976265479041417
+P(acc) = 2.354811467168088e-06
+P(good) = 1.4522913547181143e-07
+P(vgood) = 1.0416760465736603e-07
+The model classifies query as: unacc
+high, low, 5more, more, med, low
+P(unacc) = 0.0004342998675732759
+P(acc) = 2.118075326556754e-06
+P(good) = 4.090560136982909e-07
+P(vgood) = 3.208615408597082e-07
+The model classifies query as: unacc
+vhigh, high, 2, more, med, med
+P(unacc) = 0.00036006025200467894
+P(acc) = 0.00015702599017508893
+P(good) = 2.4322249463141623e-07
+P(vgood) = 7.174543770776085e-08
+The model classifies query as: unacc
+low, high, 3, more, small, low
+P(unacc) = 0.0004311039521434323
+P(acc) = 1.5286694357091977e-06
+P(good) = 2.4820627446369046e-07
+P(vgood) = 1.5057101729457706e-07
+The model classifies query as: unacc
+med, high, 3, more, big, med
+P(unacc) = 0.0002305673621609715
+P(acc) = 0.00037861622129026196
+P(good) = 4.653867646194197e-06
+P(vgood) = 3.1152624267843533e-06
+The model classifies query as: acc
+high, low, 4, 2, big, med
+P(unacc) = 0.0004245124516472849
+P(acc) = 2.3087770378569994e-06
+P(good) = 3.4255922329413527e-07
+P(vgood) = 1.9965457559328483e-08
+The model classifies query as: unacc
+vhigh, vhigh, 2, 4, small, high
+P(unacc) = 0.0003847601438905488
+P(acc) = 0.000111410435005802
+P(good) = 1.2780163921519405e-07
+P(vgood) = 1.4178368411697042e-08
+The model classifies query as: unacc
+vhigh, med, 5more, 2, small, med
+P(unacc) = 0.0005807560714048404
+P(acc) = 1.2782745594582868e-06
+P(good) = 1.4813371818124764e-07
+P(vgood) = 4.3041475535508884e-10
+The model classifies query as: unacc
+med, vhigh, 5more, more, small, low
+P(unacc) = 0.0005460161455431536
+P(acc) = 1.3291930326431731e-06
+P(good) = 1.6846579714730125e-07
+P(vgood) = 1.4684738712114796e-08
+The model classifies query as: unacc
+high, high, 4, 4, med, med
+P(unacc) = 0.00028200140925310947
+P(acc) = 0.0003774621284660212
+P(good) = 2.859198604601287e-07
+P(vgood) = 9.895922442449772e-08
+The model classifies query as: acc
+med, high, 3, 2, med, med
+P(unacc) = 0.00043217280674553727
+P(acc) = 2.444768485426886e-06
+P(good) = 1.9823776991902256e-07
+P(vgood) = 6.80344667918422e-08
+The model classifies query as: unacc
+vhigh, med, 2, 4, med, high
+P(unacc) = 0.00025082289484417445
+P(acc) = 0.00022987487830288049
+P(good) = 2.8515740749890174e-06
+P(vgood) = 4.579612996978143e-06
+The model classifies query as: unacc
+high, med, 2, more, med, low
+P(unacc) = 0.00046347490218575147
+P(acc) = 1.902087382072348e-06
+P(good) = 1.3782608029113584e-07
+P(vgood) = 1.3551916011465934e-07
+The model classifies query as: unacc
+med, low, 2, 2, small, high
+P(unacc) = 0.0003822703363609176
+P(acc) = 1.587982888241124e-06
+P(good) = 3.782928520769744e-06
+P(vgood) = 3.26102473469032e-07
+The model classifies query as: unacc
+high, med, 3, 4, big, med
+P(unacc) = 0.00023670705414843558
+P(acc) = 0.0004291819052182134
+P(good) = 3.4101616372974717e-06
+P(vgood) = 2.0290981323882755e-07
+The model classifies query as: acc
+med, low, 4, 2, big, med
+P(unacc) = 0.0003511005239188072
+P(acc) = 2.4967007502407087e-06
+P(good) = 6.8511844658827045e-06
+P(vgood) = 3.9930915118656974e-07
+The model classifies query as: unacc
+low, med, 4, more, small, med
+P(unacc) = 0.00021764571085616002
+P(acc) = 0.00024159389173761625
+P(good) = 0.00014605984612671018
+P(vgood) = 4.136900677184339e-07
+The model classifies query as: acc
+med, low, 3, 4, small, med
+P(unacc) = 0.00023359774883915593
+P(acc) = 0.00028900953750319246
+P(good) = 0.00013971042832388258
+P(vgood) = 1.8301669429384447e-07
+The model classifies query as: acc
+vhigh, low, 2, 2, small, high
+P(unacc) = 0.000517802546525243
+P(acc) = 9.562047499086339e-07
+P(good) = 1.891464260384872e-07
+P(vgood) = 1.6305123673451596e-08
+The model classifies query as: unacc
+vhigh, high, 5more, 2, med, low
+P(unacc) = 0.0009993275875601322
+P(acc) = 1.0460031319949973e-08
+P(good) = 3.8122648061350494e-10
+P(vgood) = 4.329466068571775e-09
+The model classifies query as: unacc
+low, vhigh, 2, 4, med, low
+P(unacc) = 0.00048565077332793285
+P(acc) = 1.046200045235207e-06
+P(good) = 2.3763117291575141e-07
+P(vgood) = 1.5943430601724633e-07
+The model classifies query as: unacc
+low, med, 3, 2, med, low
+P(unacc) = 0.000589228518739511
+P(acc) = 1.4514474935871843e-08
+P(good) = 1.9096905168865843e-07
+P(vgood) = 1.8633884515765666e-07
+The model classifies query as: unacc
+med, vhigh, 2, 2, small, low
+P(unacc) = 0.0010508295518204007
+P(acc) = 6.922880378349859e-09
+P(good) = 4.260054640506468e-09
+P(vgood) = 2.8935445738157234e-10
+The model classifies query as: unacc
+low, high, 3, more, big, med
+P(unacc) = 0.0002179909605885549
+P(acc) = 0.00028497995150879936
+P(good) = 7.911574998530134e-06
+P(vgood) = 4.517130518837311e-06
+The model classifies query as: acc
+high, high, 3, 4, med, low
+P(unacc) = 0.00048160786226964013
+P(acc) = 2.61857077815585e-06
+P(good) = 8.259907079959273e-09
+P(vgood) = 6.80344667918422e-08
+The model classifies query as: unacc
+low, low, 5more, 2, small, med
+P(unacc) = 0.00040906185973978274
+P(acc) = 1.334462452181728e-06
+P(good) = 1.0961895145412325e-05
+P(vgood) = 1.6887449518932017e-08
+The model classifies query as: unacc
+med, high, 4, 2, big, med
+P(unacc) = 0.00040352729898360636
+P(acc) = 2.726660029868142e-06
+P(good) = 1.851671477265596e-07
+P(vgood) = 1.5625140698604903e-07
+The model classifies query as: unacc
+high, vhigh, 3, 2, small, med
+P(unacc) = 0.0006911140041867224
+P(acc) = 1.2012984006212065e-06
+P(good) = 7.551915044534193e-09
+P(vgood) = 1.9893118944983096e-11
+The model classifies query as: unacc
+high, med, 3, 4, small, high
+P(unacc) = 0.0002296238694868621
+P(acc) = 0.0003821631126233113
+P(good) = 2.567651115141626e-06
+P(vgood) = 3.3141936162341836e-07
+The model classifies query as: acc
+med, med, 4, 4, big, high
+P(unacc) = 0.00015729785696392184
+P(acc) = 0.0005747956273035704
+P(good) = 6.295683022703024e-05
+P(vgood) = 0.0002892387155986196
+The model classifies query as: acc
+med, med, 2, 4, small, high
+P(unacc) = 0.0002087489722607838
+P(acc) = 0.00030612549073185145
+P(good) = 4.345255733316597e-05
+P(vgood) = 4.820645259976995e-06
+The model classifies query as: acc
+high, high, 4, more, big, low
+P(unacc) = 0.0004566306263652092
+P(acc) = 2.612126387397469e-06
+P(good) = 8.94974547345038e-09
+P(vgood) = 2.2656454012977108e-07
+The model classifies query as: unacc
+low, low, 3, more, med, high
+P(unacc) = 0.0001632120122999137
+P(acc) = 0.00028976378762525404
+P(good) = 0.00028928441288743133
+P(vgood) = 0.0003582419103698642
+The model classifies query as: vgood
+high, low, 2, 4, med, low
+P(unacc) = 0.00046059412688525836
+P(acc) = 1.7760944144564446e-06
+P(good) = 2.5859862934949427e-07
+P(vgood) = 1.2644789787574707e-07
+The model classifies query as: unacc
+vhigh, vhigh, 2, 2, big, low
+P(unacc) = 0.0012038090705965585
+P(acc) = 5.590849884299241e-09
+P(good) = 2.263154027769061e-10
+P(vgood) = 4.340316860723583e-10
+The model classifies query as: unacc
+low, low, 4, more, med, med
+P(unacc) = 0.00019482627112904968
+P(acc) = 0.0002516199601600824
+P(good) = 0.0004172371339722567
+P(vgood) = 1.063426821135033e-05
+The model classifies query as: good
+low, med, 3, 2, small, med
+P(unacc) = 0.0003971542756057122
+P(acc) = 1.6178162393143942e-06
+P(good) = 4.365006895740763e-06
+P(vgood) = 9.807307639876667e-09
+The model classifies query as: unacc
+vhigh, high, 5more, 4, big, med
+P(unacc) = 0.0003139185770539105
+P(acc) = 0.0002517518364494744
+P(good) = 2.3145893465819945e-07
+P(vgood) = 1.3671998111279287e-07
+The model classifies query as: unacc
+low, high, 4, 4, small, low
+P(unacc) = 0.00041577560089275527
+P(acc) = 1.7724387387286687e-06
+P(good) = 2.4688953030207937e-07
+P(vgood) = 1.5104302675318074e-07
+The model classifies query as: unacc
+med, vhigh, 5more, 4, big, low
+P(unacc) = 0.0004547589456323284
+P(acc) = 1.9931379837526797e-06
+P(good) = 1.5430595643879965e-07
+P(vgood) = 3.0382218025065097e-07
+The model classifies query as: unacc
+low, high, 4, more, big, high
+P(unacc) = 0.00017514955818095373
+P(acc) = 0.00035294079792509985
+P(good) = 7.302992306335509e-06
+P(vgood) = 0.0003219482115244046
+The model classifies query as: acc
+med, med, 4, more, med, low
+P(unacc) = 0.0003415340239692053
+P(acc) = 2.8796718272769735e-06
+P(good) = 3.7588930988491597e-06
+P(vgood) = 5.420766404586375e-06
+The model classifies query as: unacc
+vhigh, med, 3, 4, small, low
+P(unacc) = 0.0005244321973259114
+P(acc) = 1.4990987886596689e-06
+P(good) = 1.0698546313090107e-07
+P(vgood) = 6.763660441294254e-09
+The model classifies query as: unacc
+low, high, 4, 2, med, med
+P(unacc) = 0.0004001576010767845
+P(acc) = 1.9083019639333727e-06
+P(good) = 3.8885101022577505e-07
+P(vgood) = 1.434908754155217e-07
+The model classifies query as: unacc
+low, vhigh, 3, more, small, med
+P(unacc) = 0.00030240521904519653
+P(acc) = 0.0001408033474216484
+P(good) = 7.446188233910714e-06
+P(vgood) = 1.6730113032730784e-08
+The model classifies query as: unacc
+med, low, 4, 4, med, med
+P(unacc) = 0.00020293216088281018
+P(acc) = 0.0003737604824877888
+P(good) = 0.0002115806967404953
+P(vgood) = 5.057915915029884e-06
+The model classifies query as: acc
+high, low, 3, more, med, med
+P(unacc) = 0.00025440921626742897
+P(acc) = 0.0002980926262712811
+P(good) = 1.0635456356155563e-05
+P(vgood) = 2.5210549638977075e-07
+The model classifies query as: acc
+med, low, 2, 2, med, med
+P(unacc) = 0.00041331604440266725
+P(acc) = 1.6582097714631272e-06
+P(good) = 6.206367104387861e-06
+P(vgood) = 1.264478978757471e-07
+The model classifies query as: unacc
+low, med, 5more, 2, big, high
+P(unacc) = 0.0002812614174125699
+P(acc) = 2.5592538894613442e-06
+P(good) = 4.2810644554380565e-06
+P(vgood) = 1.8348581020787432e-05
+The model classifies query as: unacc
+med, med, 4, 4, med, high
+P(unacc) = 0.0001649834200077617
+P(acc) = 0.0005344590920541971
+P(good) = 7.7770202045155e-05
+P(vgood) = 0.00018318451987912578
+The model classifies query as: acc
+high, high, 5more, more, big, high
+P(unacc) = 0.00023344036578231537
+P(acc) = 0.0004129647431504569
+P(good) = 2.1479389136280913e-07
+P(vgood) = 9.713954658063933e-06
+The model classifies query as: acc
+low, low, 3, 4, big, med
+P(unacc) = 0.000186784596166706
+P(acc) = 0.0002917515634757086
+P(good) = 0.0002523519611600129
+P(vgood) = 7.961226201782236e-06
+The model classifies query as: acc
+med, high, 5more, 4, small, high
+P(unacc) = 0.00022481706014517545
+P(acc) = 0.00037228447957133573
+P(good) = 3.485499251323474e-06
+P(vgood) = 4.466186049684569e-06
+The model classifies query as: acc
+low, high, 5more, 2, small, med
+P(unacc) = 0.0004701434949045468
+P(acc) = 1.457373467514256e-06
+P(good) = 2.962674363624952e-07
+P(vgood) = 6.608132420451658e-09
+The model classifies query as: unacc
+med, high, 3, 4, small, med
+P(unacc) = 0.0002684788606567674
+P(acc) = 0.00031562883701006535
+P(good) = 3.7759575222670964e-06
+P(vgood) = 7.161522820193916e-08
+The model classifies query as: acc
+high, low, 3, more, med, high
+P(unacc) = 0.00020872305419123574
+P(acc) = 0.0003559955105110263
+P(good) = 8.50836508492445e-06
+P(vgood) = 1.2353169323098765e-05
+The model classifies query as: acc
+high, med, 5more, more, small, high
+P(unacc) = 0.00023798774986017504
+P(acc) = 0.0003375906032835324
+P(good) = 3.4367022618049453e-06
+P(vgood) = 6.116193673595811e-07
+The model classifies query as: acc
+vhigh, low, 4, more, big, med
+P(unacc) = 0.0002661233313502185
+P(acc) = 0.0002164881166660331
+P(good) = 9.934217475529923e-06
+P(vgood) = 5.78998269220526e-07
+The model classifies query as: unacc
+high, vhigh, 2, more, small, med
+P(unacc) = 0.00042508311504215515
+P(acc) = 0.00012813849606626201
+P(good) = 1.8531237686203139e-07
+P(vgood) = 4.195639632032798e-10
+The model classifies query as: unacc
+low, high, 5more, more, big, med
+P(unacc) = 0.00022249490605526055
+P(acc) = 0.00028146168050251794
+P(good) = 9.128740382919386e-06
+P(vgood) = 5.749075205792942e-06
+The model classifies query as: acc
+vhigh, high, 4, more, small, high
+P(unacc) = 0.0002967086617806704
+P(acc) = 0.0002105260899904104
+P(good) = 2.021589565767615e-07
+P(vgood) = 3.700554155452928e-07
+The model classifies query as: unacc
+low, vhigh, 4, 2, small, low
+P(unacc) = 0.0008851964044179507
+P(acc) = 7.2950782481536165e-09
+P(good) = 9.875581212083174e-09
+P(vgood) = 8.391279264065597e-10
+The model classifies query as: unacc
+low, high, 5more, 4, small, med
+P(unacc) = 0.0002590790748516545
+P(acc) = 0.00023463712826979515
+P(good) = 7.406685909062382e-06
+P(vgood) = 1.3216264840903315e-07
+The model classifies query as: unacc
+med, low, 3, 2, small, low
+P(unacc) = 0.0007089931131157425
+P(acc) = 1.2914318669430827e-08
+P(good) = 1.862805710985101e-07
+P(vgood) = 9.150834714692225e-09
+The model classifies query as: unacc
+low, med, 3, 4, big, med
+P(unacc) = 0.0001850942378303557
+P(acc) = 0.0003493341088985458
+P(good) = 0.00011594549566811402
+P(vgood) = 5.884384583926e-06
+The model classifies query as: acc
+med, med, 4, 4, small, high
+P(unacc) = 0.0001859906256609239
+P(acc) = 0.000428575687024592
+P(good) = 5.9253487272499046e-05
+P(vgood) = 9.64129051995399e-06
+The model classifies query as: acc
+low, low, 4, 2, med, med
+P(unacc) = 0.00034816862140932823
+P(acc) = 1.7473608344450165e-06
+P(good) = 1.4387487378353678e-05
+P(vgood) = 3.6669890383966647e-07
+The model classifies query as: unacc
+vhigh, vhigh, 5more, 4, small, low
+P(unacc) = 0.0007283549627603123
+P(acc) = 8.948629317735103e-07
+P(good) = 7.261456773590571e-09
+P(vgood) = 5.063703004177515e-10
+The model classifies query as: unacc
+high, high, 2, 4, med, med
+P(unacc) = 0.00031650791080728744
+P(acc) = 0.00026961580604715796
+P(good) = 2.0967456433742773e-07
+P(vgood) = 4.947961221224886e-08
+The model classifies query as: unacc
+low, high, 2, more, small, med
+P(unacc) = 0.0002833172419375681
+P(acc) = 0.00015739633449153958
+P(good) = 6.300620813309066e-06
+P(vgood) = 1.0950619439605603e-07
+The model classifies query as: unacc
+high, vhigh, 2, 2, small, low
+P(unacc) = 0.0012705484581101204
+P(acc) = 6.4018033606246025e-09
+P(good) = 2.1300273202532337e-10
+P(vgood) = 1.4467722869078612e-11
+The model classifies query as: unacc
+vhigh, high, 3, 4, small, high
+P(unacc) = 0.0002983604547189819
+P(acc) = 0.00022697344077091117
+P(good) = 1.5103830089068385e-07
+P(vgood) = 1.7545730909475092e-07
+The model classifies query as: unacc
+low, low, 2, 4, small, high
+P(unacc) = 0.00019916506344715048
+P(acc) = 0.00019243620591911258
+P(good) = 0.0001607744621327141
+P(vgood) = 9.456971730601924e-06
+The model classifies query as: unacc
+high, low, 5more, more, small, med
+P(unacc) = 0.00029272861685429325
+P(acc) = 0.00023608547154026454
+P(good) = 9.349851741675221e-06
+P(vgood) = 1.6887449518932014e-08
+The model classifies query as: unacc
+low, low, 2, 2, med, high
+P(unacc) = 0.0003205977717018385
+P(acc) = 1.4905544630928709e-06
+P(good) = 8.440659261967492e-06
+P(vgood) = 8.984123144071828e-06
+The model classifies query as: unacc
+low, vhigh, 4, more, big, high
+P(unacc) = 0.00020549042652726068
+P(acc) = 0.0002338764323600059
+P(good) = 7.302992306335509e-06
+P(vgood) = 3.577202350271163e-05
+The model classifies query as: acc
+med, high, 3, more, big, high
+P(unacc) = 0.00018916265980107872
+P(acc) = 0.00045216037938261496
+P(good) = 3.7230941169553577e-06
+P(vgood) = 0.0001526478589124333
+The model classifies query as: acc
+high, high, 4, 4, small, med
+P(unacc) = 0.0003179084209903067
+P(acc) = 0.0003026818954680358
+P(good) = 2.1784370320771713e-07
+P(vgood) = 5.208380232868301e-09
+The model classifies query as: unacc
+low, vhigh, 4, more, med, high
+P(unacc) = 0.00021553067538038418
+P(acc) = 0.00021746405114175986
+P(good) = 9.021343437237981e-06
+P(vgood) = 2.26556148850507e-05
+The model classifies query as: acc
+high, low, 3, 4, big, low
+P(unacc) = 0.00039951641599511264
+P(acc) = 2.5786880224985546e-06
+P(good) = 2.474038834902088e-07
+P(vgood) = 2.745250414407667e-07
+The model classifies query as: unacc
+high, med, 3, 2, big, med
+P(unacc) = 0.00042954561949716107
+P(acc) = 2.6657261193677857e-06
+P(good) = 1.3640646549189888e-07
+P(vgood) = 1.0145490661941375e-08
+The model classifies query as: unacc
+high, vhigh, 3, 4, small, low
+P(unacc) = 0.000636981573007728
+P(acc) = 1.391431960431757e-06
+P(good) = 6.293262537111827e-09
+P(vgood) = 3.9786237889966187e-10
+The model classifies query as: unacc
+vhigh, med, 4, 2, med, high
+P(unacc) = 0.00040553839603873473
+P(acc) = 1.9989119852424393e-06
+P(good) = 1.5554040409031003e-07
+P(vgood) = 4.579612996978143e-07
+The model classifies query as: unacc
+high, vhigh, 4, 4, med, low
+P(unacc) = 0.0005533616984553849
+P(acc) = 1.799464077804556e-06
+P(good) = 9.530662015337624e-09
+P(vgood) = 1.0995469380499744e-08
+The model classifies query as: unacc
+vhigh, low, 3, 2, big, med
+P(unacc) = 0.000485614986247194
+P(acc) = 1.4496972098171856e-06
+P(good) = 2.9688466018825054e-07
+P(vgood) = 1.3726252072038335e-08
+The model classifies query as: unacc
+med, vhigh, 5more, more, big, med
+P(unacc) = 0.0002760971767296881
+P(acc) = 0.0002477928564148673
+P(good) = 5.369847284070229e-06
+P(vgood) = 4.4054216136344384e-07
+The model classifies query as: unacc
+vhigh, low, 5more, 4, med, med
+P(unacc) = 0.00028647918361987204
+P(acc) = 0.0002143429290252553
+P(good) = 1.0579034837024765e-05
+P(vgood) = 2.212838212825574e-07
+The model classifies query as: unacc
+low, med, 4, 2, big, high
+P(unacc) = 0.00026987431549303266
+P(acc) = 2.687216583934412e-06
+P(good) = 4.2810644554380565e-06
+P(vgood) = 2.096980688089992e-05
+The model classifies query as: unacc
+vhigh, vhigh, 5more, 2, small, med
+P(unacc) = 0.0007902525537837554
+P(acc) = 7.725835249473163e-07
+P(good) = 8.713748128308685e-09
+P(vgood) = 2.5318515020887572e-11
+The model classifies query as: unacc
+med, med, 4, 4, small, low
+P(unacc) = 0.00037916543857913665
+P(acc) = 2.5817812471360964e-06
+P(good) = 2.4688953030207936e-06
+P(vgood) = 1.967610310194692e-07
+The model classifies query as: unacc
+med, low, 2, 2, big, high
+P(unacc) = 0.00032329750210138207
+P(acc) = 2.129765285405743e-06
+P(good) = 4.019361553317853e-06
+P(vgood) = 9.783074204070957e-06
+The model classifies query as: unacc
+vhigh, med, 5more, more, big, med
+P(unacc) = 0.00027484218956273494
+P(acc) = 0.00024687241374196753
+P(good) = 4.564370191459694e-06
+P(vgood) = 3.744608371589272e-07
+The model classifies query as: unacc
+high, vhigh, 2, 2, big, high
+P(unacc) = 0.0005270906293001307
+P(acc) = 1.4252673740759998e-06
+P(good) = 5.431569666645746e-09
+P(vgood) = 2.1267552617545555e-08
+The model classifies query as: unacc
+med, low, 4, 4, med, high
+P(unacc) = 0.00016649011790737596
+P(acc) = 0.00044636143951779097
+P(good) = 0.00016926455739239623
+P(vgood) = 0.0002478378798364643
+The model classifies query as: acc
+med, vhigh, 4, 2, big, low
+P(unacc) = 0.0007918277860032367
+P(acc) = 1.299872598099574e-08
+P(good) = 6.172238257551986e-09
+P(vgood) = 1.736126744289434e-08
+The model classifies query as: unacc
+med, vhigh, 2, 2, big, low
+P(unacc) = 0.0008887181058095399
+P(acc) = 9.284804272139811e-09
+P(good) = 4.526308055538123e-09
+P(vgood) = 8.68063372144717e-09
+The model classifies query as: unacc
+low, low, 2, 2, small, med
+P(unacc) = 0.00044052815664284294
+P(acc) = 1.0008468391362963e-06
+P(good) = 8.038723106635706e-06
+P(vgood) = 9.649971153675435e-09
+The model classifies query as: unacc
+low, vhigh, 3, 4, small, high
+P(unacc) = 0.0002443266715808986
+P(acc) = 0.00018800510907229087
+P(good) = 5.13530223028325e-06
+P(vgood) = 5.653624404164195e-07
+The model classifies query as: unacc
+high, high, 3, 4, small, high
+P(unacc) = 0.0002663217481719771
+P(acc) = 0.00034856635546961357
+P(good) = 1.5103830089068385e-07
+P(vgood) = 1.7545730909475092e-07
+The model classifies query as: acc
+low, med, 2, 4, big, high
+P(unacc) = 0.00016691553183927632
+P(acc) = 0.0003090299071524573
+P(good) = 7.848618168303104e-05
+P(vgood) = 0.0002096980688089992
+The model classifies query as: acc
+med, high, 5more, 4, small, low
+P(unacc) = 0.0004583180410684907
+P(acc) = 2.2426775877791312e-06
+P(good) = 1.4522913547181143e-07
+P(vgood) = 9.114665407519529e-08
+The model classifies query as: unacc
+high, med, 2, 4, big, med
+P(unacc) = 0.00026018213389869364
+P(acc) = 0.0003179125223838618
+P(good) = 2.8855213854055536e-06
+P(vgood) = 1.4757077326460183e-07
+The model classifies query as: acc
+low, high, 2, 2, small, high
+P(unacc) = 0.00041538680400287953
+P(acc) = 1.305345300039747e-06
+P(good) = 1.7381022933266388e-07
+P(vgood) = 1.850277077726464e-07
+The model classifies query as: unacc
+high, high, 2, 2, med, low
+P(unacc) = 0.0009606339535554803
+P(acc) = 1.2047714645299519e-08
+P(good) = 2.7956608578323693e-10
+P(vgood) = 2.473980610612443e-09
+The model classifies query as: unacc
+low, vhigh, 2, 2, med, low
+P(unacc) = 0.0008812967701317702
+P(acc) = 6.498136926926752e-09
+P(good) = 9.505246916630057e-09
+P(vgood) = 7.971715300862316e-09
+The model classifies query as: unacc
+vhigh, low, 2, 4, big, med
+P(unacc) = 0.0002941441784993334
+P(acc) = 0.00017288981539301251
+P(good) = 6.280252427059146e-06
+P(vgood) = 1.9965457559328484e-07
+The model classifies query as: unacc
+low, med, 2, 4, small, high
+P(unacc) = 0.00019736266468292285
+P(acc) = 0.0002304170360347269
+P(good) = 7.386934746638214e-05
+P(vgood) = 6.989935626966641e-06
+The model classifies query as: acc
+low, med, 2, 2, med, med
+P(unacc) = 0.00038723513892699105
+P(acc) = 1.494453345249027e-06
+P(good) = 4.847675927481329e-06
+P(vgood) = 1.3551916011465936e-07
+The model classifies query as: unacc
+med, vhigh, 5more, 2, big, med
+P(unacc) = 0.0004934056009998229
+P(acc) = 1.720783725103245e-06
+P(good) = 1.851671477265596e-07
+P(vgood) = 1.5191109012532546e-08
+The model classifies query as: unacc
+med, high, 5more, more, small, high
+P(unacc) = 0.00022828913829413573
+P(acc) = 0.00033297493825013886
+P(good) = 4.04317913153523e-06
+P(vgood) = 6.475969772042624e-06
+The model classifies query as: acc
+low, high, 3, 2, small, med
+P(unacc) = 0.0004606264201089081
+P(acc) = 1.4755906358581838e-06
+P(good) = 2.567651115141625e-07
+P(vgood) = 5.192104044640589e-09
+The model classifies query as: unacc
+high, low, 5more, 2, big, med
+P(unacc) = 0.00044242436943830955
+P(acc) = 2.198835274149523e-06
+P(good) = 3.4255922329413527e-07
+P(vgood) = 1.7469775364412425e-08
+The model classifies query as: unacc
+low, vhigh, 2, 4, big, med
+P(unacc) = 0.00027684157976407854
+P(acc) = 0.00015639703695091592
+P(good) = 5.771042770811106e-06
+P(vgood) = 2.517383779219679e-07
+The model classifies query as: unacc
+vhigh, high, 3, more, small, high
+P(unacc) = 0.00030296833818954525
+P(acc) = 0.00020300730106218143
+P(good) = 1.752044290331933e-07
+P(vgood) = 2.544130981873888e-07
+The model classifies query as: unacc
+vhigh, med, 3, more, big, low
+P(unacc) = 0.0004503779108490104
+P(acc) = 1.7982612871492236e-06
+P(good) = 1.3185958330883558e-07
+P(vgood) = 2.9421922919629994e-07
+The model classifies query as: unacc
+low, low, 5more, 2, med, high
+P(unacc) = 0.0002976979308659929
+P(acc) = 1.9874059507904944e-06
+P(good) = 1.1509989902682942e-05
+P(vgood) = 1.5722215502125703e-05
+The model classifies query as: unacc
+vhigh, med, 5more, 4, small, low
+P(unacc) = 0.0005352675733037195
+P(acc) = 1.4805913962070805e-06
+P(good) = 1.234447651510397e-07
+P(vgood) = 8.608295107101776e-09
+The model classifies query as: unacc
+high, low, 4, 4, big, low
+P(unacc) = 0.0003912619445902549
+P(acc) = 2.674194986294798e-06
+P(good) = 2.854660194117794e-07
+P(vgood) = 3.993091511865697e-07
+The model classifies query as: unacc
+vhigh, low, 5more, 2, big, med
+P(unacc) = 0.0004956483537316402
+P(acc) = 1.4317997133996898e-06
+P(good) = 3.4255922329413527e-07
+P(vgood) = 1.7469775364412425e-08
+The model classifies query as: unacc
+vhigh, high, 4, 4, med, high
+P(unacc) = 0.00025919313049455164
+P(acc) = 0.000293532536909832
+P(good) = 2.2873588836810298e-07
+P(vgood) = 4.849001996800388e-06
+The model classifies query as: acc
+med, med, 3, more, big, high
+P(unacc) = 0.0001630969389623474
+P(acc) = 0.0004957421026966021
+P(good) = 6.329259998824109e-05
+P(vgood) = 0.00028833484461237397
+The model classifies query as: acc
+high, low, 3, more, big, med
+P(unacc) = 0.00024255785526118228
+P(acc) = 0.00032059018297100043
+P(good) = 8.609655145459267e-06
+P(vgood) = 3.980613100891117e-07
+The model classifies query as: acc
+vhigh, vhigh, 4, more, big, high
+P(unacc) = 0.0002944045533900177
+P(acc) = 0.0001871011458880047
+P(good) = 2.1479389136280913e-07
+P(vgood) = 1.2335180518176422e-06
+The model classifies query as: unacc
+low, vhigh, 4, 4, big, med
+P(unacc) = 0.00024665960302288205
+P(acc) = 0.0002189558517312823
+P(good) = 7.86960377837878e-06
+P(vgood) = 5.034767558439358e-07
+The model classifies query as: unacc
+vhigh, vhigh, 4, 2, med, low
+P(unacc) = 0.0011249722687848177
+P(acc) = 7.2779133581579625e-09
+P(good) = 3.8122648061350494e-10
+P(vgood) = 5.497734690249872e-10
+The model classifies query as: unacc
+high, high, 4, more, small, high
+P(unacc) = 0.00026484732897200775
+P(acc) = 0.0003233079239138446
+P(good) = 2.021589565767615e-07
+P(vgood) = 3.700554155452928e-07
+The model classifies query as: acc
+vhigh, vhigh, 2, 4, med, med
+P(unacc) = 0.00041600805919321467
+P(acc) = 0.00011633744503015497
+P(good) = 2.0967456433742773e-07
+P(vgood) = 5.497734690249872e-09
+The model classifies query as: unacc
+high, high, 5more, 2, big, low
+P(unacc) = 0.0008504636443300626
+P(acc) = 1.7275968170618182e-08
+P(good) = 3.086119128775993e-10
+P(vgood) = 6.835999055639644e-09
+The model classifies query as: unacc
+high, low, 2, 4, small, med
+P(unacc) = 0.00031045158371268425
+P(acc) = 0.00019796750478115935
+P(good) = 5.9108258137027245e-06
+P(vgood) = 6.655152519776162e-09
+The model classifies query as: unacc
+med, vhigh, 4, 2, small, low
+P(unacc) = 0.0009362654277497554
+P(acc) = 9.692032529689804e-09
+P(good) = 5.8091654188724564e-09
+P(vgood) = 5.787089147631447e-10
+The model classifies query as: unacc
+vhigh, med, 5more, 2, med, low
+P(unacc) = 0.0008616249672270431
+P(acc) = 1.1468227109824666e-08
+P(good) = 6.480850170429585e-09
+P(vgood) = 8.177880351746686e-09
+The model classifies query as: unacc
+vhigh, med, 5more, more, med, high
+P(unacc) = 0.00023650399268401335
+P(acc) = 0.0002741365008332488
+P(good) = 4.510671718618991e-06
+P(vgood) = 1.1620767979832039e-05
+The model classifies query as: acc
+med, low, 5more, 2, small, low
+P(unacc) = 0.0007236417311553238
+P(acc) = 1.2754882636474894e-08
+P(good) = 2.1493912049828092e-07
+P(vgood) = 1.1646516909608285e-08
+The model classifies query as: unacc
+vhigh, med, 3, more, med, high
+P(unacc) = 0.00023171646246773777
+P(acc) = 0.00027756320709366436
+P(good) = 3.909248822803125e-06
+P(vgood) = 9.130603412725174e-06
+The model classifies query as: acc
+med, high, 3, 2, med, low
+P(unacc) = 0.0007228242366342612
+P(acc) = 1.758826248508551e-08
+P(good) = 6.6079256639674184e-09
+P(vgood) = 6.80344667918422e-08
+The model classifies query as: unacc
+high, med, 4, 4, small, high
+P(unacc) = 0.00022487957466275338
+P(acc) = 0.0003963173019797302
+P(good) = 2.962674363624953e-06
+P(vgood) = 4.820645259976993e-07
+The model classifies query as: acc
+low, vhigh, 3, 4, med, med
+P(unacc) = 0.00026416942104695037
+P(acc) = 0.00019631943848838655
+P(good) = 8.425105221558458e-06
+P(vgood) = 2.192221707737137e-07
+The model classifies query as: unacc
+low, med, 2, 2, big, low
+P(unacc) = 0.0006174937028040904
+P(acc) = 1.1562894078891616e-08
+P(good) = 1.3081030280505172e-07
+P(vgood) = 2.1397762123367266e-07
+The model classifies query as: unacc
+high, vhigh, 4, 4, small, low
+P(unacc) = 0.0006238207967059153
+P(acc) = 1.4429664774847854e-06
+P(good) = 7.261456773590571e-09
+P(vgood) = 5.787089147631446e-10
+The model classifies query as: unacc
+high, vhigh, 4, more, big, high
+P(unacc) = 0.00026279064161659297
+P(acc) = 0.0002873339026137216
+P(good) = 2.1479389136280913e-07
+P(vgood) = 1.2335180518176422e-06
+The model classifies query as: acc
+vhigh, low, 5more, 2, small, high
+P(unacc) = 0.0004808166503448685
+P(acc) = 1.2749396665448454e-06
+P(good) = 2.579269445979371e-07
+P(vgood) = 2.8533966428540297e-08
+The model classifies query as: unacc
+high, med, 4, 4, med, high
+P(unacc) = 0.00019947995328211182
+P(acc) = 0.0004942309883511931
+P(good) = 3.888510102257751e-06
+P(vgood) = 9.159225993956286e-06
+The model classifies query as: acc
+high, vhigh, 2, more, small, low
+P(unacc) = 0.0007109664776233228
+P(acc) = 9.218596839299426e-07
+P(good) = 6.177079228734379e-09
+P(vgood) = 4.195639632032798e-10
+The model classifies query as: unacc
+low, med, 3, more, big, low
+P(unacc) = 0.0003143577364315241
+P(acc) = 2.24782660893653e-06
+P(good) = 4.4832258325004095e-06
+P(vgood) = 8.532357646692698e-06
+The model classifies query as: unacc
+low, low, 4, more, med, low
+P(unacc) = 0.00032585379854330486
+P(acc) = 1.810215540720017e-06
+P(good) = 1.390790446574189e-05
+P(vgood) = 1.063426821135033e-05
+The model classifies query as: unacc
+vhigh, low, 4, 2, med, low
+P(unacc) = 0.0008342915147699486
+P(acc) = 1.0056753004000093e-08
+P(good) = 1.4105379782699686e-08
+P(vgood) = 1.2644789787574708e-08
+The model classifies query as: unacc
+low, low, 5more, more, small, low
+P(unacc) = 0.0003828442675156754
+P(acc) = 1.3824646986630853e-06
+P(good) = 1.059649864056525e-05
+P(vgood) = 4.897360360490284e-07
+The model classifies query as: unacc
+vhigh, high, 4, 4, small, low
+P(unacc) = 0.0005956785051251974
+P(acc) = 1.4179509909829348e-06
+P(good) = 7.261456773590571e-09
+P(vgood) = 5.208380232868301e-09
+The model classifies query as: unacc
+med, med, 4, 2, big, low
+P(unacc) = 0.0005819137085057344
+P(acc) = 2.1506982986738405e-08
+P(good) = 1.0492805037838373e-07
+P(vgood) = 2.951415465292037e-07
+The model classifies query as: unacc
+high, low, 4, 4, small, med
+P(unacc) = 0.0002766053584206999
+P(acc) = 0.0002771545066936231
+P(good) = 8.060217018685534e-06
+P(vgood) = 1.3310305039552324e-08
+The model classifies query as: acc
+low, med, 4, 2, big, low
+P(unacc) = 0.000550172960769058
+P(acc) = 1.6188051710448268e-08
+P(good) = 1.7837768564325234e-07
+P(vgood) = 4.279552424673453e-07
+The model classifies query as: unacc
+vhigh, med, 4, more, small, med
+P(unacc) = 0.00031181933574584466
+P(acc) = 0.00019327511339009296
+P(good) = 4.295877827256182e-06
+P(vgood) = 1.426517474891151e-08
+The model classifies query as: unacc
+med, high, 3, 2, med, high
+P(unacc) = 0.0003545643097595429
+P(acc) = 2.919651572524195e-06
+P(good) = 1.5859021593521806e-07
+P(vgood) = 3.3336888728002672e-06
+The model classifies query as: unacc
+low, vhigh, 2, more, big, med
+P(unacc) = 0.00028111712539750065
+P(acc) = 0.00013988306410516705
+P(good) = 6.694409614140883e-06
+P(vgood) = 3.6502064798685335e-07
+The model classifies query as: unacc
+vhigh, vhigh, 2, more, big, high
+P(unacc) = 0.0003304287392478679
+P(acc) = 0.00013364367563428907
+P(good) = 1.575155203327267e-07
+P(vgood) = 6.167590259088211e-07
+The model classifies query as: unacc
+vhigh, low, 4, 2, small, low
+P(unacc) = 0.0009405211796940726
+P(acc) = 8.064377408867996e-09
+P(good) = 1.0746956024914046e-08
+P(vgood) = 6.655152519776163e-10
+The model classifies query as: unacc
+low, vhigh, 4, more, med, med
+P(unacc) = 0.0002627069176310262
+P(acc) = 0.00018209339222111218
+P(good) = 1.1276679296547476e-05
+P(vgood) = 4.6235948745001427e-07
+The model classifies query as: unacc
+vhigh, vhigh, 3, 4, small, low
+P(unacc) = 0.0007136109351740711
+P(acc) = 9.060487184206789e-07
+P(good) = 6.293262537111827e-09
+P(vgood) = 3.9786237889966187e-10
+The model classifies query as: unacc
+high, med, 2, 4, small, high
+P(unacc) = 0.000252396484642584
+P(acc) = 0.00028308378712837875
+P(good) = 2.172627866658299e-06
+P(vgood) = 2.4103226299884966e-07
+The model classifies query as: acc
+high, vhigh, 3, 4, big, low
+P(unacc) = 0.0005387144432875275
+P(acc) = 1.8661558057555332e-06
+P(good) = 6.686591445681317e-09
+P(vgood) = 1.1935871366989856e-08
+The model classifies query as: unacc
+high, med, 3, 2, big, high
+P(unacc) = 0.0003524089061367554
+P(acc) = 3.1835290346406646e-06
+P(good) = 1.091251723935191e-07
+P(vgood) = 4.971290424351274e-07
+The model classifies query as: unacc
+high, high, 5more, more, big, med
+P(unacc) = 0.0002845367548591312
+P(acc) = 0.0003457957789030934
+P(good) = 2.684923642035114e-07
+P(vgood) = 1.9824397261354968e-07
+The model classifies query as: acc
+med, med, 4, 4, small, med
+P(unacc) = 0.00022670102011889437
+P(acc) = 0.0003588675933519174
+P(good) = 7.406685909062381e-05
+P(vgood) = 1.967610310194692e-07
+The model classifies query as: acc
+low, high, 4, 2, small, low
+P(unacc) = 0.0007544962641683204
+P(acc) = 1.1008936265395459e-08
+P(good) = 9.875581212083174e-09
+P(vgood) = 7.552151337659038e-09
+The model classifies query as: unacc
+high, med, 4, 2, med, high
+P(unacc) = 0.00036199064881309876
+P(acc) = 3.069757691622318e-06
+P(good) = 1.5554040409031003e-07
+P(vgood) = 4.579612996978143e-07
+The model classifies query as: unacc
+low, vhigh, 5more, 4, med, high
+P(unacc) = 0.00022120844998651262
+P(acc) = 0.00023155894334539242
+P(good) = 7.7770202045155e-06
+P(vgood) = 1.3671491740978872e-05
+The model classifies query as: acc
+med, high, 2, 2, big, high
+P(unacc) = 0.00037157269472285544
+P(acc) = 2.3259278774825875e-06
+P(good) = 1.0863139333291496e-07
+P(vgood) = 3.828159471158201e-06
+The model classifies query as: unacc
+low, med, 5more, 4, med, high
+P(unacc) = 0.00016256594143304116
+P(acc) = 0.0003831247971714676
+P(good) = 0.00013220934347676352
+P(vgood) = 0.0002324153595966408
+The model classifies query as: acc
+med, vhigh, 4, 4, small, med
+P(unacc) = 0.00030847901367776493
+P(acc) = 0.00021689799598192808
+P(good) = 4.356874064154343e-06
+P(vgood) = 1.1574178295262894e-08
+The model classifies query as: unacc
+vhigh, vhigh, 5more, more, big, med
+P(unacc) = 0.00037398617575203205
+P(acc) = 0.00014920860171217817
+P(good) = 2.684923642035114e-07
+P(vgood) = 2.2027108068172187e-08
+The model classifies query as: unacc
+low, med, 3, 2, big, med
+P(unacc) = 0.0003358852964489081
+P(acc) = 2.1697770739040117e-06
+P(good) = 4.637819826724561e-06
+P(vgood) = 2.9421922919629994e-07
+The model classifies query as: unacc
+low, low, 4, more, big, low
+P(unacc) = 0.0003106742737664428
+P(acc) = 1.9468355815290745e-06
+P(good) = 1.1258779805600579e-05
+P(vgood) = 1.6790949807395257e-05
+The model classifies query as: unacc
+low, high, 5more, more, med, med
+P(unacc) = 0.00023336599267033848
+P(acc) = 0.0002617099836251483
+P(good) = 1.1276679296547476e-05
+P(vgood) = 3.641080963668863e-06
+The model classifies query as: acc
+high, vhigh, 4, 4, big, high
+P(unacc) = 0.00025879382577451545
+P(acc) = 0.0003212552661167304
+P(good) = 1.8516714772655957e-07
+P(vgood) = 8.507021047018224e-07
+The model classifies query as: acc
+med, high, 5more, 4, med, high
+P(unacc) = 0.00019942449963291048
+P(acc) = 0.00046426064511248934
+P(good) = 4.57471776736206e-06
+P(vgood) = 8.485753494400679e-05
+The model classifies query as: acc
+high, high, 5more, more, small, med
+P(unacc) = 0.000336439224800862
+P(acc) = 0.00025783018602423634
+P(good) = 2.5269869572095184e-07
+P(vgood) = 6.608132420451656e-09
+The model classifies query as: unacc
+vhigh, low, 5more, 4, big, low
+P(unacc) = 0.00045682603174883904
+P(acc) = 1.6584154953766189e-06
+P(good) = 2.854660194117794e-07
+P(vgood) = 3.4939550728824854e-07
+The model classifies query as: unacc
+vhigh, vhigh, 5more, 4, big, high
+P(unacc) = 0.00030216012087114924
+P(acc) = 0.0001992280720103754
+P(good) = 1.8516714772655957e-07
+P(vgood) = 7.443643416140945e-07
+The model classifies query as: unacc
+vhigh, med, 5more, more, med, med
+P(unacc) = 0.0002882709610397416
+P(acc) = 0.0002295480338302505
+P(good) = 5.638339648273739e-06
+P(vgood) = 2.3715853020065388e-07
+The model classifies query as: unacc
+low, low, 3, 4, small, high
+P(unacc) = 0.0001811952832865053
+P(acc) = 0.00025978887799080197
+P(good) = 0.0001900061825204803
+P(vgood) = 1.300333612957765e-05
+The model classifies query as: acc
+high, vhigh, 5more, more, big, med
+P(unacc) = 0.0003338265864095319
+P(acc) = 0.0002291417812008451
+P(good) = 2.684923642035114e-07
+P(vgood) = 2.2027108068172187e-08
+The model classifies query as: unacc
+high, med, 4, 4, big, high
+P(unacc) = 0.00019018740887456002
+P(acc) = 0.0005315314403022264
+P(good) = 3.147841511351513e-06
+P(vgood) = 1.4461935779930977e-05
+The model classifies query as: acc
+low, med, 3, 2, med, high
+P(unacc) = 0.0002890320944553812
+P(acc) = 2.409402839354726e-06
+P(good) = 4.583257240527802e-06
+P(vgood) = 9.130603412725176e-06
+The model classifies query as: unacc
+med, high, 2, 2, med, high
+P(unacc) = 0.000389727712380324
+P(acc) = 2.162704868536441e-06
+P(good) = 1.3419172117595374e-07
+P(vgood) = 2.424500998400194e-06
+The model classifies query as: unacc
+med, high, 3, 2, small, low
+P(unacc) = 0.0008148608630380025
+P(acc) = 1.4103795388983663e-08
+P(good) = 5.034610029689462e-09
+P(vgood) = 3.580761410096958e-09
+The model classifies query as: unacc
+vhigh, high, 2, 2, med, high
+P(unacc) = 0.0005279039013151661
+P(acc) = 1.3022738993337713e-06
+P(good) = 6.709586058797687e-09
+P(vgood) = 1.212250499200097e-07
+The model classifies query as: unacc
+med, high, 2, more, med, low
+P(unacc) = 0.00044458711048408334
+P(acc) = 1.876081331742455e-06
+P(good) = 1.6214832975427747e-07
+P(vgood) = 1.434908754155217e-06
+The model classifies query as: unacc
+med, vhigh, 3, 4, med, high
+P(unacc) = 0.00022923423149489902
+P(acc) = 0.00031148812861086443
+P(good) = 3.9647553983804515e-06
+P(vgood) = 7.4081974951117046e-06
+The model classifies query as: acc
+vhigh, vhigh, 3, more, small, high
+P(unacc) = 0.00035545104244285236
+P(acc) = 0.00013452291034240935
+P(good) = 1.752044290331933e-07
+P(vgood) = 2.8268122020820974e-08
+The model classifies query as: unacc
+vhigh, med, 5more, more, big, high
+P(unacc) = 0.0002254867259440748
+P(acc) = 0.0002948260480659469
+P(good) = 3.651496153167755e-06
+P(vgood) = 1.8348581020787432e-05
+The model classifies query as: acc
+low, high, 5more, 4, big, high
+P(unacc) = 0.00017976356364425656
+P(acc) = 0.0003758165903832082
+P(good) = 6.295683022703025e-06
+P(vgood) = 0.0001942790931612787
+The model classifies query as: acc
+high, vhigh, 5more, 2, small, high
+P(unacc) = 0.0005787204931752716
+P(acc) = 1.4169324771515786e-06
+P(good) = 6.9709985026469485e-09
+P(vgood) = 1.240607236023491e-09
+The model classifies query as: unacc
+vhigh, high, 5more, more, big, high
+P(unacc) = 0.00026152341730499996
+P(acc) = 0.0002689072746095999
+P(good) = 2.1479389136280913e-07
+P(vgood) = 9.713954658063933e-06
+The model classifies query as: acc
+vhigh, high, 2, more, med, high
+P(unacc) = 0.0002954015447784866
+P(acc) = 0.00018752744150406304
+P(good) = 1.9457799570513298e-07
+P(vgood) = 3.515526447680281e-06
+The model classifies query as: unacc
+med, vhigh, 3, 4, small, low
+P(unacc) = 0.0005268268648936097
+P(acc) = 1.5046880502343416e-06
+P(good) = 1.2586525074223655e-07
+P(vgood) = 7.95724757799324e-09
+The model classifies query as: unacc
+med, low, 3, more, big, low
+P(unacc) = 0.0003355302323783961
+P(acc) = 2.4941347679691344e-06
+P(good) = 5.739770096972843e-06
+P(vgood) = 7.961226201782236e-06
+The model classifies query as: unacc
+high, high, 4, more, big, med
+P(unacc) = 0.00027301704818467247
+P(acc) = 0.00036308556784824816
+P(good) = 2.684923642035114e-07
+P(vgood) = 2.2656454012977108e-07
+The model classifies query as: acc
+low, high, 5more, more, big, high
+P(unacc) = 0.00018253983489744969
+P(acc) = 0.0003361340932619999
+P(good) = 7.302992306335509e-06
+P(vgood) = 0.00028170468508385415
+The model classifies query as: acc
+low, high, 5more, more, med, high
+P(unacc) = 0.00019145871933869317
+P(acc) = 0.00031254573584010517
+P(good) = 9.021343437237981e-06
+P(vgood) = 0.00017841296721977427
+The model classifies query as: acc

@@ -1,0 +1,14 @@
+sunny,hot,high,weak,no
+sunny,hot,high,strong,no
+overcast,hot,high,weak,no
+rain,mild,high,weak,yes
+rain,cool,normal,weak,yes
+rain,cool,normal,strong,no
+overcast,cool,normal,strong,yes
+sunny,mild,high,weak,no
+sunny,cool,normal,weak,no
+rain,mild,normal,weak,no
+sunny,mild,normal,weak,no
+overcast,mild,high,strong,no
+overcast,hot,normal,weak,no
+rain,mild,high,strong,yes
